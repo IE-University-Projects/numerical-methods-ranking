@@ -18,5 +18,11 @@ The full notebook takes about 4 minutes to run, mostly the starting-point experi
 
 ## Data
 
-`data/cfb2017.csv`: all 776 games of the 2017 season between two FBS teams, bowls included.
-Source: Kenneth Massey, https://masseyratings.com/scores.php?s=cf2017&sub=11604
+- `data/cfb2017.csv`: all 776 games of the 2017 season between two FBS teams, bowls included (main analysis).
+  Source: Kenneth Massey, https://masseyratings.com/scores.php?s=cf2017&sub=11604
+- `data/cfb2017_div1.csv`: all 1503 Division I games (FBS and FCS), used for one Colley comparison.
+  Source: https://masseyratings.com/scores.php?s=cf2017&sub=11590
+
+## Figures
+
+`figures/` holds the Colley error plot and the Bradley–Terry convergence plot, written by the notebook.
